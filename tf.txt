@@ -1,0 +1,7 @@
+alias tf=terraform
+tf workspace list  ----->to know the list of workspaces
+tf workspace new dev ----> to create the new workspace(like dev enviroenment)
+tf workspace select dev ----> to move the one workspace to another workspace
+Switched to workspace "dev".
+tf workspace delete dev---> to delete the work space but before delete need to go to the default workspace
+Deleted workspace "dev"!
